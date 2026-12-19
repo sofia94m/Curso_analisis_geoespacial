@@ -1,10 +1,13 @@
-# Recurrencia de quemas, frontera agropecuaria y relieve en el complejo de páramos Cruz Verde–Sumapaz (2000–2022)
-Propuesta de investigación para el curso de Análisis Geoespacial, Universidad Nacional de Colombia.
+# Recurrencia de áreas quemadas en los páramos de Colombia
 
-## Contenido
-- `Sofia_Moreno_Presentacion_problema_investigacion.pdf`: presentación del problema de investigación.
+Trabajo final del curso Análisis Geoespacial (UNAL Medellín). 33 complejos de páramo, dos periodos (2000–2011, T = 12; 2012–2022, T = 11).
+Modelos del artículo: M1 (GLM binomial), M2 (+ intercepto aleatorio por complejo), M3 (+ efecto espacial BYM2, INLA).
+
+## Estructura
+- `articulo/`: artículo final.
+- `presentacion/`: presentación final.
+- `scripts_articulo/`: scripts de los modelos M1–M3, validación
+- `scripts_exploracion/`: scripts del curso (geoestadística, clustering, patrón de puntos, GLM, GWR/MGWR, SAR/SEM, CAR/INLA). Ver `scripts_exploracion/LEEME.md`.
 
 ## Datos
-- Paramo Fire Atlas (Obando-Cabrera et al., 2025)
-- MapBiomas Colombia, Colección 3
-- DEM SRTM de 30 m
+Los datos (Paramo Fire Atlas, DEM, MapBiomas) no se incluyen por tamaño.
