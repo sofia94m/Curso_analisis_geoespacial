@@ -1,0 +1,16 @@
+# En Miniforge Prompt, dentro del entorno:  conda activate paramo
+# pip install -r requisitos.txt
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+scikit-learn
+scikit-gstat
+statsmodels
+libpysal
+esda
+spreg
+mgwr
+pointpats
+shapely
